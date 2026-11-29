@@ -3,14 +3,14 @@
 ## Latest TILs
 
 <!-- TIL-START -->
+- [Lock Down SSH Connections To A Mac](https://github.com/jbranchaud/til/blob/master/mac/lock-down-ssh-connections-to-a-mac.md) <sup>`mac` · 2026-11-29</sup>
+- [Add A Newline While On iOS](https://github.com/jbranchaud/til/blob/master/claude-code/add-a-newline-while-on-ios.md) <sup>`claude-code` · 2026-11-28</sup>
 - [Push A Set Of Refs Atomically](https://github.com/jbranchaud/til/blob/master/git/push-a-set-of-refs-atomically.md) <sup>`git` · 2026-11-28</sup>
 - [Dry Run Various uv Version Bumps](https://github.com/jbranchaud/til/blob/master/python/dry-run-various-uv-version-bumps.md) <sup>`python` · 2026-11-27</sup>
 - [hk Uses Pkl For Configuration](https://github.com/jbranchaud/til/blob/master/pkl/hk-uses-pkl-for-configuration.md) <sup>`pkl` · 2026-11-25</sup>
-- [Toggle Through TODO Statuses On Current Block](https://github.com/jbranchaud/til/blob/master/logseq/toggle-through-todo-statuses-on-current-block.md) <sup>`logseq` · 2026-11-25</sup>
-- [Generate Simple SVG Diagram With D2 Lang](https://github.com/jbranchaud/til/blob/master/workflow/generate-simple-svg-diagram-with-d2-lang.md) <sup>`workflow` · 2026-11-24</sup>
 <!-- TIL-END -->
 
-I've written <!-- TIL-COUNT-START -->1,920<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
+I've written <!-- TIL-COUNT-START -->1,922<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
 
 ### Top TIL Topics
 
