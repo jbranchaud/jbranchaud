@@ -3,14 +3,14 @@
 ## Latest TILs
 
 <!-- TIL-START -->
+- [Control Timezone Status Line Script Runs In](https://github.com/jbranchaud/til/blob/master/claude-code/control-timezone-status-line-script-runs-in.md) <sup>`claude-code` · 2026-12-08</sup>
 - [Use Set Instead Of Dict For Presence Lookup](https://github.com/jbranchaud/til/blob/master/python/use-set-instead-of-dict-for-presence-lookup.md) <sup>`python` · 2026-12-08</sup>
 - [Check If File Exists And Is Non-Empty](https://github.com/jbranchaud/til/blob/master/unix/check-if-file-exists-and-is-non-empty.md) <sup>`unix` · 2026-12-07</sup>
 - [Turn On Foreign Key Constraint Enforcement](https://github.com/jbranchaud/til/blob/master/sqlite/turn-on-foreign-key-constraint-enforcement.md) <sup>`sqlite` · 2026-12-06</sup>
 - [Allow A Script To Accept JSON and pkl Input](https://github.com/jbranchaud/til/blob/master/python/allow-a-script-to-accept-json-and-pkl-input.md) <sup>`python` · 2026-12-06</sup>
-- [Give Hash A Non-Nil Default Value](https://github.com/jbranchaud/til/blob/master/ruby/give-hash-a-non-nil-default-value.md) <sup>`ruby` · 2026-12-06</sup>
 <!-- TIL-END -->
 
-I've written <!-- TIL-COUNT-START -->1,932<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
+I've written <!-- TIL-COUNT-START -->1,933<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
 
 ### Top TIL Topics
 
