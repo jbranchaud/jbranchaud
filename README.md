@@ -3,14 +3,14 @@
 ## Latest TILs
 
 <!-- TIL-START -->
+- [Resolve 1Password Secret Reference To Value](https://github.com/jbranchaud/til/blob/master/workflow/resolve-1password-secret-reference-to-value.md) <sup>`workflow` · 2026-12-13</sup>
 - [Capture Output From Command Run Through Subprocess](https://github.com/jbranchaud/til/blob/master/python/capture-output-from-command-run-through-subprocess.md) <sup>`python` · 2026-12-11</sup>
 - [Count Items In Zero-Length Array](https://github.com/jbranchaud/til/blob/master/postgres/count-items-in-zero-length-array.md) <sup>`postgres` · 2026-12-10</sup>
 - [Control Timezone Status Line Script Runs In](https://github.com/jbranchaud/til/blob/master/claude-code/control-timezone-status-line-script-runs-in.md) <sup>`claude-code` · 2026-12-08</sup>
 - [Use Set Instead Of Dict For Presence Lookup](https://github.com/jbranchaud/til/blob/master/python/use-set-instead-of-dict-for-presence-lookup.md) <sup>`python` · 2026-12-08</sup>
-- [Check If File Exists And Is Non-Empty](https://github.com/jbranchaud/til/blob/master/unix/check-if-file-exists-and-is-non-empty.md) <sup>`unix` · 2026-12-07</sup>
 <!-- TIL-END -->
 
-I've written <!-- TIL-COUNT-START -->1,935<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
+I've written <!-- TIL-COUNT-START -->1,936<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
 
 ### Top TIL Topics
 
