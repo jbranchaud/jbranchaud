@@ -3,20 +3,20 @@
 ## Latest TILs
 
 <!-- TIL-START -->
+- [Point Mailhog At Default SMTP Port](https://github.com/jbranchaud/til/blob/master/rails/point-mailhog-at-default-smtp-port.md) <sup>`rails` · 2026-12-18</sup>
 - [Embed Nested Loops In Set Comprehension](https://github.com/jbranchaud/til/blob/master/python/embed-nested-loops-in-set-comprehension.md) <sup>`python` · 2026-12-15</sup>
 - [Create A Repo That Uses SHA-256 For Hashing](https://github.com/jbranchaud/til/blob/master/git/create-a-repo-that-uses-sha-256-for-hashing.md) <sup>`git` · 2026-12-14</sup>
 - [Resolve 1Password Secret Reference To Value](https://github.com/jbranchaud/til/blob/master/workflow/resolve-1password-secret-reference-to-value.md) <sup>`workflow` · 2026-12-13</sup>
 - [Capture Output From Command Run Through Subprocess](https://github.com/jbranchaud/til/blob/master/python/capture-output-from-command-run-through-subprocess.md) <sup>`python` · 2026-12-11</sup>
-- [Count Items In Zero-Length Array](https://github.com/jbranchaud/til/blob/master/postgres/count-items-in-zero-length-array.md) <sup>`postgres` · 2026-12-10</sup>
 <!-- TIL-END -->
 
-I've written <!-- TIL-COUNT-START -->1,938<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
+I've written <!-- TIL-COUNT-START -->1,939<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
 
 ### Top TIL Topics
 
 <!-- TIL-TOP-START -->
 <a href="https://github.com/jbranchaud/til/tree/master/unix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/unix-192-dark.svg"><img alt="unix: 192 TILs" src="assets/tiles/unix-192-light.svg"></picture></a>
-<a href="https://github.com/jbranchaud/til/tree/master/rails"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/rails-189-dark.svg"><img alt="rails: 189 TILs" src="assets/tiles/rails-189-light.svg"></picture></a>
+<a href="https://github.com/jbranchaud/til/tree/master/rails"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/rails-190-dark.svg"><img alt="rails: 190 TILs" src="assets/tiles/rails-190-light.svg"></picture></a>
 <a href="https://github.com/jbranchaud/til/tree/master/postgres"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/postgres-177-dark.svg"><img alt="postgres: 177 TILs" src="assets/tiles/postgres-177-light.svg"></picture></a>
 <a href="https://github.com/jbranchaud/til/tree/master/ruby"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/ruby-174-dark.svg"><img alt="ruby: 174 TILs" src="assets/tiles/ruby-174-light.svg"></picture></a>
 <a href="https://github.com/jbranchaud/til/tree/master/vim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/vim-159-dark.svg"><img alt="vim: 159 TILs" src="assets/tiles/vim-159-light.svg"></picture></a>
