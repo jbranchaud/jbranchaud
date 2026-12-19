@@ -30,11 +30,11 @@ I've written <!-- TIL-COUNT-START -->1,939<!-- TIL-COUNT-END --> TILs and counti
 ## Latest Blogmarks
 
 <!-- BLOGMARKS-START -->
+- [Taking over Android photo frames](https://still.visualmode.dev/blogmarks/380) <sup>`ai-assisted-coding` · 2026-12-19</sup>
+- [1Password links November security breach to fake job interview](https://still.visualmode.dev/blogmarks/379) <sup>`security` · 2026-12-18</sup>
 - [Job stability isn’t career stability](https://still.visualmode.dev/blogmarks/378) <sup>`career` · 2026-12-15</sup>
 - [Opus & Sonnet keep breaking written rules in skills](https://still.visualmode.dev/blogmarks/377) <sup>`agent-skills` `claude` · 2026-12-14</sup>
 - [Git 3.0's upcoming SHA-256 default will be a costly mistake](https://still.visualmode.dev/blogmarks/376) <sup>`git` `github` · 2026-12-14</sup>
-- [Database Rankings](https://still.visualmode.dev/blogmarks/375) <sup>`databases` `postgresql` `aeo` · 2026-12-13</sup>
-- [Fuzzyset - an interactive human-readable visualization of a code library](https://still.visualmode.dev/blogmarks/374) <sup>`visualization` `readability` `software-development` · 2026-12-11</sup>
 <!-- BLOGMARKS-END -->
 
 More at [still.visualmode.dev/blogmarks](https://still.visualmode.dev/blogmarks).
