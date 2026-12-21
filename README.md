@@ -3,14 +3,14 @@
 ## Latest TILs
 
 <!-- TIL-START -->
+- [Display A Cute Ghostty Animation](https://github.com/jbranchaud/til/blob/master/ghostty/display-a-cute-ghostty-animation.md) <sup>`ghostty` · 2026-12-21</sup>
+- [Deploy App Via Hatchbox CLI](https://github.com/jbranchaud/til/blob/master/devops/deploy-app-via-hatchbox-cli.md) <sup>`devops` · 2026-12-20</sup>
 - [Dim The Window When It Loses Focus](https://github.com/jbranchaud/til/blob/master/ghostty/dim-the-window-when-it-loses-focus.md) <sup>`ghostty` · 2026-12-20</sup>
 - [Trigger Render Deploy With Private URL Hook](https://github.com/jbranchaud/til/blob/master/devops/trigger-render-deploy-with-private-url-hook.md) <sup>`devops` · 2026-12-18</sup>
 - [Point Mailhog At Default SMTP Port](https://github.com/jbranchaud/til/blob/master/rails/point-mailhog-at-default-smtp-port.md) <sup>`rails` · 2026-12-18</sup>
-- [Embed Nested Loops In Set Comprehension](https://github.com/jbranchaud/til/blob/master/python/embed-nested-loops-in-set-comprehension.md) <sup>`python` · 2026-12-15</sup>
-- [Create A Repo That Uses SHA-256 For Hashing](https://github.com/jbranchaud/til/blob/master/git/create-a-repo-that-uses-sha-256-for-hashing.md) <sup>`git` · 2026-12-14</sup>
 <!-- TIL-END -->
 
-I've written <!-- TIL-COUNT-START -->1,941<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
+I've written <!-- TIL-COUNT-START -->1,943<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
 
 ### Top TIL Topics
 
