@@ -3,14 +3,14 @@
 ## Latest TILs
 
 <!-- TIL-START -->
+- [Multi-Line Expressions With Backslash Syntax](https://github.com/jbranchaud/til/blob/master/ruby/multi-line-expressions-with-backslash-syntax.md) <sup>`ruby` · 2026-12-22</sup>
 - [Display A Cute Ghostty Animation](https://github.com/jbranchaud/til/blob/master/ghostty/display-a-cute-ghostty-animation.md) <sup>`ghostty` · 2026-12-21</sup>
 - [Deploy App Via Hatchbox CLI](https://github.com/jbranchaud/til/blob/master/devops/deploy-app-via-hatchbox-cli.md) <sup>`devops` · 2026-12-20</sup>
 - [Dim The Window When It Loses Focus](https://github.com/jbranchaud/til/blob/master/ghostty/dim-the-window-when-it-loses-focus.md) <sup>`ghostty` · 2026-12-20</sup>
 - [Trigger Render Deploy With Private URL Hook](https://github.com/jbranchaud/til/blob/master/devops/trigger-render-deploy-with-private-url-hook.md) <sup>`devops` · 2026-12-18</sup>
-- [Point Mailhog At Default SMTP Port](https://github.com/jbranchaud/til/blob/master/rails/point-mailhog-at-default-smtp-port.md) <sup>`rails` · 2026-12-18</sup>
 <!-- TIL-END -->
 
-I've written <!-- TIL-COUNT-START -->1,943<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
+I've written <!-- TIL-COUNT-START -->1,944<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
 
 ### Top TIL Topics
 
@@ -18,7 +18,7 @@ I've written <!-- TIL-COUNT-START -->1,943<!-- TIL-COUNT-END --> TILs and counti
 <a href="https://github.com/jbranchaud/til/tree/master/unix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/unix-192-dark.svg"><img alt="unix: 192 TILs" src="assets/tiles/unix-192-light.svg"></picture></a>
 <a href="https://github.com/jbranchaud/til/tree/master/rails"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/rails-190-dark.svg"><img alt="rails: 190 TILs" src="assets/tiles/rails-190-light.svg"></picture></a>
 <a href="https://github.com/jbranchaud/til/tree/master/postgres"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/postgres-177-dark.svg"><img alt="postgres: 177 TILs" src="assets/tiles/postgres-177-light.svg"></picture></a>
-<a href="https://github.com/jbranchaud/til/tree/master/ruby"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/ruby-174-dark.svg"><img alt="ruby: 174 TILs" src="assets/tiles/ruby-174-light.svg"></picture></a>
+<a href="https://github.com/jbranchaud/til/tree/master/ruby"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/ruby-175-dark.svg"><img alt="ruby: 175 TILs" src="assets/tiles/ruby-175-light.svg"></picture></a>
 <a href="https://github.com/jbranchaud/til/tree/master/vim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/vim-159-dark.svg"><img alt="vim: 159 TILs" src="assets/tiles/vim-159-light.svg"></picture></a>
 <a href="https://github.com/jbranchaud/til/tree/master/git"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/git-141-dark.svg"><img alt="git: 141 TILs" src="assets/tiles/git-141-light.svg"></picture></a>
 <a href="https://github.com/jbranchaud/til/tree/master/javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/javascript-107-dark.svg"><img alt="javascript: 107 TILs" src="assets/tiles/javascript-107-light.svg"></picture></a>
