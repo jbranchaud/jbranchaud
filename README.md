@@ -3,14 +3,14 @@
 ## Latest TILs
 
 <!-- TIL-START -->
+- [Claude's Worktree Convention](https://github.com/jbranchaud/til/blob/master/claude-code/claudes-worktree-convention.md) <sup>`claude-code` · 2026-12-29</sup>
+- [Switch Between Git Worktree Branches](https://github.com/jbranchaud/til/blob/master/workflow/switch-between-git-worktree-branches.md) <sup>`workflow` · 2026-12-28</sup>
 - [Fetch Multiple Values At Once From ENV](https://github.com/jbranchaud/til/blob/master/ruby/fetch-multiple-values-at-once-from-env.md) <sup>`ruby` · 2026-12-27</sup>
 - [Export Your Goodreads History](https://github.com/jbranchaud/til/blob/master/internet/export-your-goodreads-history.md) <sup>`internet` · 2026-12-26</sup>
 - [Secure Secret Comparison That Prevents Timing Attacks](https://github.com/jbranchaud/til/blob/master/rails/secure-secret-comparison-that-prevents-timing-attacks.md) <sup>`rails` · 2026-12-25</sup>
-- [Reset Folder Access Policy For An App](https://github.com/jbranchaud/til/blob/master/mac/reset-folder-access-policy-for-an-app.md) <sup>`mac` · 2026-12-22</sup>
-- [Multi-Line Expressions With Backslash Syntax](https://github.com/jbranchaud/til/blob/master/ruby/multi-line-expressions-with-backslash-syntax.md) <sup>`ruby` · 2026-12-22</sup>
 <!-- TIL-END -->
 
-I've written <!-- TIL-COUNT-START -->1,948<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
+I've written <!-- TIL-COUNT-START -->1,950<!-- TIL-COUNT-END --> TILs and counting, more at [jbranchaud/til](https://github.com/jbranchaud/til).
 
 ### Top TIL Topics
 
